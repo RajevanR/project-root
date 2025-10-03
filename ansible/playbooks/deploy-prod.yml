@@ -1,0 +1,8 @@
+---
+- name: Deploy to PROD
+  hosts: web
+  vars:
+    env_name: PROD
+    build_sha: "{{ lookup('env','GITHUB_SHA') | default('local', true) }}"
+  roles:
+    - app

@@ -1,0 +1,8 @@
+# Node / OS / Ansible / Python
+node_modules/
+.DS_Store
+.env
+__pycache__/
+.venv/
+*.retry
+*.log

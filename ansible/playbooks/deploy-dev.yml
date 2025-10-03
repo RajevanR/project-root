@@ -1,0 +1,8 @@
+---
+- name: Deploy to DEV
+  hosts: web
+  vars:
+    env_name: DEV
+    build_sha: "{{ lookup('env','GITHUB_SHA') | default('local', true) }}"
+  roles:
+    - app
